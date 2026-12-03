@@ -21,6 +21,16 @@
   <img src="https://capsule-render.vercel.app/api?type=rect&color=0:020617,100:0f172a&height=2" />
 </p>
 
+---
+
+## 🦦 My 2026 GitHub Wrapped
+
+<p align="center">
+  <a href="https://git-wrapped.com/profiles/Nawoth-Th"><img src="https://git-wrapped.com/api/github/wrapped-card?username=Nawoth-Th&theme=0" alt="My 2026 GitHub Wrapped" width="720"></a>
+</p>
+
+---
+
 ## 🧠 About Me
 I am an **undergraduate Information Technology student** with hands-on experience in **React-based frontend development**, **backend services**, and **automation systems**. I focus on writing clean, maintainable code and building systems that scale.
 
